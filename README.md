@@ -14,11 +14,13 @@
 
 ## Projects
 
-<table>
-<tr><td><a href="https://github.com/HarshBhardwaj231?tab=repositories"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-inventory.svg" width="440" alt="card-inventory" /></a></td><td><a href="https://github.com/HarshBhardwaj231/HABIT-TRACKER-BACKEND"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-habit.svg" width="440" alt="card-habit" /></a></td></tr>
-<tr><td><a href="https://github.com/HarshBhardwaj231/schedulo"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-schedulo.svg" width="440" alt="card-schedulo" /></a></td><td><a href="https://github.com/HarshBhardwaj231/SmartLab"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-smartlab.svg" width="440" alt="card-smartlab" /></a></td></tr>
-<tr><td><a href="https://github.com/HarshBhardwaj231/neetcode-submissions"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-neetcode.svg" width="440" alt="card-neetcode" /></a></td><td></td></tr>
-</table>
+<p align="center">
+  <a href="https://github.com/HarshBhardwaj231?tab=repositories"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-inventory.svg" width="48%" alt="Inventory Management" /></a>
+  <a href="https://github.com/HarshBhardwaj231/HABIT-TRACKER-BACKEND"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-habit.svg" width="48%" alt="Habit Tracker Backend" /></a>
+  <a href="https://github.com/HarshBhardwaj231/schedulo"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-schedulo.svg" width="48%" alt="Schedulo" /></a>
+  <a href="https://github.com/HarshBhardwaj231/SmartLab"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-smartlab.svg" width="48%" alt="SmartLab" /></a>
+  <a href="https://github.com/HarshBhardwaj231/neetcode-submissions"><img src="https://raw.githubusercontent.com/HarshBhardwaj231/HarshBhardwaj231/main/card-neetcode.svg" width="48%" alt="NeetCode Submissions" /></a>
+</p>
 
 ## Activity
 
